@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expo HORECA Minsk — набросок «Меню»</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Набросок концепции главной страницы. Не официальный сайт выставки Expo HORECA Minsk.">
+<meta name="theme-color" content="#2b0613">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sofia+Sans+Extra+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="menu.css">
+</head>
+<body data-mode="exhibitor">
+<a class="skip" href="#main">К содержанию</a>
+<p class="draft">Набросок концепции. Не официальный сайт выставки</p>
+
+<header class="head" id="top">
+  <div class="wrap head__in">
+    <a class="head__sign" href="#top" aria-label="Expo HORECA Minsk, к началу"><img src="img/sign_small.png" alt="Expo HORECA Minsk" width="300" height="223"></a>
+    <p class="head__when"><b id="headDates"></b><span id="headVenue"></span></p>
+    <nav class="head__nav" aria-label="Разделы">
+      <a href="#audience" data-for="exhibitor">Посетители</a>
+      <a href="#entry" data-for="visitor">Вход</a>
+      <a href="#programme" data-for="visitor">Программа</a>
+      <a href="#sections">Разделы</a>
+      <a href="#past">Как это было</a>
+      <a href="#route">Как добраться</a>
+    </nav>
+    <div class="head__aux">
+      <div class="seg" role="group" aria-label="Для кого страница">
+        <button type="button" class="seg__b" data-mode-set="exhibitor" aria-pressed="true">Участнику</button>
+        <button type="button" class="seg__b" data-mode-set="visitor" aria-pressed="false">Посетителю</button>
+      </div>
+      <a class="btn btn--hot head__cta" data-cta href="#">Стать участником</a>
+      <button class="head__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu__nav" aria-label="Меню">
+    <a href="#audience" data-for="exhibitor">Посетители 2026</a>
+    <a href="#entry" data-for="visitor">Вход и билет</a>
+    <a href="#programme" data-for="visitor">Программа</a>
+    <a href="#sections">Разделы выставки</a>
+    <a href="#past">Как это было</a>
+    <a href="#route">Как добраться</a>
+    <a href="#partners">Партнёры</a>
+  </nav>
+</div>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero__in">
+      <div class="hero__left">
+        <p class="hero__kicker"><span id="heroEdition"></span><b id="heroTagline"></b></p>
+        <h1 class="hero__sign" id="heroTitle"><img src="img/sign.png" alt="Expo HORECA Minsk. In HoReCa we trust" width="1400" height="1042"></h1>
+      </div>
+      <div class="hero__right" aria-hidden="true">
+        <figure class="print print--a"><img src="img/photo/gloves.jpg" alt=""><i class="tape"></i></figure>
+        <figure class="print print--b"><img src="img/photo/blindfold.jpg" alt=""><i class="tape"></i></figure>
+        <p class="label label--dates"><b id="heroDates"></b><span id="heroYear"></span></p>
+        <p class="sticker" id="heroSticker"></p>
+      </div>
+      <p class="hero__place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10C18.5 15.2 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/></svg><span id="heroPlace"></span></p>
+    </div>
+
+    <div class="wrap doors" role="group" aria-label="Для кого страница">
+      <div class="door is-on" data-door="exhibitor">
+        <button type="button" class="door__tab" data-mode-set="exhibitor" aria-pressed="true"><span class="door__who">Я участник</span><span class="door__go">Страница для участника</span></button>
+        <p class="door__pitch" id="pitchExhibitor"></p>
+        <div class="door__btns">
+          <a class="btn btn--hot" id="doorApply" href="#">Стать участником</a>
+          <a class="link" id="doorPdf" href="#" target="_blank" rel="noopener">Презентация 2027, PDF</a>
+        </div>
+      </div>
+      <div class="door" data-door="visitor">
+        <button type="button" class="door__tab" data-mode-set="visitor" aria-pressed="false"><span class="door__who">Я посетитель</span><span class="door__go">Страница для посетителя</span></button>
+        <p class="door__pitch" id="pitchVisitor"></p>
+        <div class="door__btns">
+          <a class="btn btn--hot" id="doorTicket" href="#">Получить билет</a>
+          <a class="link" href="#programme">Программа</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="flow" id="flow">
+
+    <section class="sec audience" id="audience" data-for="exhibitor" aria-labelledby="audienceTitle">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="label label--sm"><b>Итоги 2026</b></p>
+          <h2 class="sec__title" id="audienceTitle">Кто придёт к вашему стенду</h2>
+        </div>
+        <div class="stats" id="stats"></div>
+        <div class="audience__mid">
+          <p class="audience__lead" id="audienceLead"></p>
+          <figure class="print print--f"><img src="img/photo/tables.jpg" alt="" loading="lazy"><i class="tape"></i><figcaption data-cap="tables"></figcaption></figure>
+        </div>
+        <div class="bars">
+          <div class="bars__col"><h3 class="bars__h">Отрасль посетителей</h3><ol class="lines" id="barsIndustry"></ol></div>
+          <div class="bars__col"><h3 class="bars__h">Должность</h3><ol class="lines" id="barsPosition"></ol></div>
+        </div>
+        <button type="button" class="more" id="barsMore" aria-expanded="false">Показать все строки</button>
+        <p class="note" id="statsSource"></p>
+      </div>
+    </section>
+
+    <section class="sec reach" id="reach" data-for="exhibitor" aria-labelledby="reachTitle">
+      <div class="wrap reach__in">
+        <h2 class="reach__title" id="reachTitle">О вас узнают до открытия</h2>
+        <div class="reach__row" id="reachRow"></div>
+      </div>
+    </section>
+
+    <section class="sec speakers" id="speakers" data-for="exhibitor" aria-labelledby="speakersTitle">
+      <div class="wrap sec__head sec__head--row">
+        <div>
+          <p class="label label--sm"><b>Программа 2026</b></p>
+          <h2 class="sec__title" id="speakersTitle">Кто выступал</h2>
+          <p class="speakers__lead" id="speakersLead"></p>
+        </div>
+        <div class="speakers__ctrl">
+          <a class="link" href="#programme">Программа по дням</a>
+          <button type="button" class="arr" id="speakersPrev" aria-label="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+          <button type="button" class="arr" id="speakersNext" aria-label="Вперёд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="faces" id="facesTop"></div>
+    </section>
+
+    <section class="sec entry" id="entry" data-for="visitor" aria-labelledby="entryTitle">
+      <div class="wrap entry__in">
+        <div class="entry__text">
+          <h2 class="sec__title" id="entryTitle">Вход</h2>
+          <p class="entry__lead">Зарегистрируйтесь заранее, и билет будет бесплатным. Он же пускает на лекции и мастер-классы.</p>
+          <div class="entry__btns">
+            <a class="btn btn--hot" id="entryTicket" href="#">Получить билет</a>
+            <a class="link link--light" id="entryRules" href="#" target="_blank" rel="noopener">Правила посещения, PDF</a>
+          </div>
+        </div>
+        <div class="receipt" id="receipt"></div>
+      </div>
+    </section>
+
+    <section class="sec programme" id="programme" data-for="visitor" aria-labelledby="programmeTitle">
+      <div class="wrap">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="label label--sm label--white"><b id="programmeLabel"></b></p>
+            <h2 class="sec__title" id="programmeTitle">Программа</h2>
+          </div>
+          <p class="programme__note" id="programmeNote"></p>
+        </div>
+        <div class="days" role="tablist" aria-label="Дни программы" id="days"></div>
+        <div class="chips" role="group" aria-label="Площадки" id="chips"></div>
+        <ol class="sched" id="sched"></ol>
+        <div class="programme__foot">
+          <button type="button" class="more more--light" id="schedMore" aria-expanded="false"></button>
+          <a class="link link--light" id="programmePdf" href="#" target="_blank" rel="noopener">Программа 2026 целиком, PDF</a>
+        </div>
+      </div>
+      <div class="cast" id="cast">
+        <div class="wrap cast__head">
+          <h3 class="cast__title"><span id="castTitle"></span><i id="castCount"></i></h3>
+          <p class="cast__hint">Нажмите на портрет, и в расписании останутся выступления этого спикера.</p>
+          <div class="cast__ctrl">
+            <button type="button" class="arr arr--light" id="castPrev" aria-label="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+            <button type="button" class="arr arr--light" id="castNext" aria-label="Вперёд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="faces" id="faces"></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker__run" id="ticker"></div></div>
+
+    <section class="sec sections" id="sections" aria-labelledby="sectionsTitle">
+      <div class="wrap sections__in">
+        <div class="card" id="sectionsCard">
+          <img class="card__stamp" src="img/stamp.png" alt="" width="394" height="283" loading="lazy">
+          <p class="card__top"><span>Expo HORECA Minsk</span><span id="cardDates"></span></p>
+          <h2 class="card__title" id="sectionsTitle">Разделы выставки</h2>
+          <ol class="menu-list" id="sectionsList"></ol>
+          <p class="card__foot" id="cardFoot"></p>
+        </div>
+        <div class="sections__prints">
+          <figure class="print print--c"><img src="img/photo/sauces.jpg" alt="" loading="lazy"><i class="tape"></i><figcaption data-cap="sauces"></figcaption></figure>
+          <figure class="print print--d"><img src="img/photo/tea.jpg" alt="" loading="lazy"><i class="tape"></i><figcaption data-cap="tea"></figcaption></figure>
+          <figure class="print print--e"><img src="img/photo/cutlery.jpg" alt="" loading="lazy"><i class="tape"></i><figcaption data-cap="cutlery"></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec past" id="past" aria-labelledby="pastTitle">
+      <div class="wrap sec__head sec__head--row">
+        <h2 class="sec__title" id="pastTitle">Как это было в 2026</h2>
+        <div class="past__ctrl">
+          <a class="link" id="pastResults" href="#" target="_blank" rel="noopener">Итоги 2026, PDF</a>
+          <button type="button" class="arr" id="pastPrev" aria-label="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+          <button type="button" class="arr" id="pastNext" aria-label="Вперёд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="strip" id="strip"></div>
+    </section>
+
+    <section class="sec join" id="join" data-for="exhibitor" aria-labelledby="joinTitle">
+      <div class="wrap join__in">
+        <div>
+          <h2 class="join__title" id="joinTitle">Оставьте заявку на участие</h2>
+          <p class="join__lead" id="joinLead"></p>
+          <div class="join__btns">
+            <a class="btn btn--paper" id="joinApply" href="#">Стать участником</a>
+            <a class="link link--light" id="joinPdf" href="#" target="_blank" rel="noopener">Презентация выставки 2027, PDF</a>
+          </div>
+        </div>
+        <div class="join__side">
+          <h3 class="join__h" id="joinSideTitle"></h3>
+          <ol class="team" id="team"></ol>
+          <p class="join__contact" id="joinContact"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec route" id="route" aria-labelledby="routeTitle">
+      <div class="wrap route__in">
+        <div>
+          <h2 class="sec__title" id="routeTitle">Как добраться</h2>
+          <p class="route__addr" id="routeAddr"></p>
+          <a class="link" id="routeMap" href="#" target="_blank" rel="noopener">Открыть на Яндекс Картах</a>
+        </div>
+        <div class="route__way">
+          <p class="route__stop" id="routeStop"></p>
+          <ol class="lines lines--plain" id="routeLines"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec partners" id="partners" aria-labelledby="partnersTitle">
+      <div class="wrap">
+        <h2 class="sec__title sec__title--sm" id="partnersTitle">Партнёры 2026</h2>
+        <dl class="plist" id="plist"></dl>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img class="foot__stamp" src="img/stamp.png" alt="" width="394" height="283" loading="lazy">
+    <div class="foot__cols">
+      <div><p class="foot__h">Организатор</p><p id="footOrg"></p></div>
+      <div><p class="foot__h">Выставка</p><p id="footShow"></p></div>
+      <div><p class="foot__h">Страница</p><p><a href="#sections">Разделы</a><br><a href="#past">Как это было</a><br><a href="#route">Как добраться</a><br><a href="#partners">Партнёры</a></p></div>
+    </div>
+    <p class="foot__note">Набросок концепции главной страницы, 2026. Не официальный сайт выставки Expo HORECA Minsk. Знак выставки, бумажные ярлыки, фон первого экрана, тексты, числа, фото и портреты спикеров — с сайта horecaexpo.by. Программа, спикеры и итоги — 2026 года.</p>
+  </div>
+</footer>
+
+<div class="bar" id="bar">
+  <div class="seg seg--bar" role="group" aria-label="Для кого страница">
+    <button type="button" class="seg__b" data-mode-set="exhibitor" aria-pressed="true">Участнику</button>
+    <button type="button" class="seg__b" data-mode-set="visitor" aria-pressed="false">Посетителю</button>
+  </div>
+  <a class="btn btn--hot" data-cta href="#">Стать участником</a>
+</div>
+
+<aside class="badge" aria-label="О наброске">
+  <span class="badge__dot"></span><span class="badge__txt">Набросок концепции<span class="badge__long"> · не официальный сайт выставки</span></span>
+</aside>
+
+<script src="data.js"></script>
+<script src="menu.js"></script>
+</body>
+</html>
